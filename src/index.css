@@ -1,0 +1,197 @@
+/* جهت صفحه راست‌به‌چپ برای فارسی */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top, #1f2933, #020617);
+  color: #e5e7eb;
+  direction: rtl;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 24px;
+}
+
+/* ظرف اصلی اپ */
+.app {
+  width: 100%;
+  max-width: 800px;
+}
+
+/* هدر */
+.app-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.app-header p {
+  margin-top: 8px;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* ساختار اصلی */
+.app-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* کارت‌ها */
+.card {
+  background: rgba(15, 23, 42, 0.96);
+  border-radius: 16px;
+  padding: 16px 18px;
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.card h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+/* فرم */
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.input,
+.button {
+  font: inherit;
+}
+
+.input {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #4b5563;
+  background: #020617;
+  color: #e5e7eb;
+  min-width: 140px;
+}
+
+.input::placeholder {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.button {
+  padding: 8px 18px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  cursor: pointer;
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+/* لیست هزینه‌ها */
+.expense-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(55, 65, 81, 0.9);
+  font-size: 13px;
+}
+
+.expense-main {
+  display: flex;
+  flex-direction: column;
+}
+
+.expense-meta {
+  font-size: 11px;
+  color: #9ca3af;
+}
+
+.badge-category {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px solid rgba(59, 130, 246, 0.4);
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+.delete-btn {
+  border-radius: 999px;
+  border: none;
+  padding: 4px 10px;
+  font-size: 12px;
+  background: rgba(239, 68, 68, 0.12);
+  color: #fecaca;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: rgba(239, 68, 68, 0.2);
+}
+
+/* خلاصه ماه */
+.summary-highlight {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.summary-highlight strong {
+  color: #22c55e;
+}
+
+.summary-list {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  font-size: 13px;
+}
+
+/* فوتر */
+.app-footer {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 11px;
+  color: #6b7280;
+}
+
+/* ریسپانسیو برای موبایل */
+@media (max-width: 640px) {
+  #root {
+    padding: 12px;
+  }
+  .card {
+    padding: 14px;
+  }
+}
